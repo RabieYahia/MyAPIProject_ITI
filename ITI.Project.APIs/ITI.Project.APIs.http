@@ -1,0 +1,6 @@
+@ITI.Project.APIs_HostAddress = http://localhost:5072
+
+GET {{ITI.Project.APIs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
